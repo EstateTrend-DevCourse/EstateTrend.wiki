@@ -3,12 +3,12 @@ pull으로 main 진행상황 모두 받아오고, requirements.txt 확인
 
 - (가상환경 생성하지 않았을 경우) shell 실행후 가상환경 생성
 ```
-python -m venv venv
+python -m venv {venv name}
 ```
 
 - 가상환경 활성화
 ```
-source venv/bin/activate
+source {venv name}/bin/activate
 ```
 
 - 패키지 다운로드
